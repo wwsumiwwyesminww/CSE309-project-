@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water Leakage Request Form</title>
+  <link rel="stylesheet" href="water.css">
+  <!-- <script src="water_request_form.js"></script> -->
+</head>
+<body>
+
+
+
+
+<div class="form-container">
+  <h3 class="section-title">💧 Water Leakage Indicators</h3>
+
+  <div class="severity-group">
+    <div class="form-field">
+      <label for="leakLevel">Leak Level:</label>
+      <select id="leakLevel" name="leakLevel" required>
+        <option value="" disabled selected>Select leak level</option>
+        <option value="Minor Drip">Minor Drip</option>
+        <option value="Moderate Flow">Moderate Flow</option>
+        <option value="Severe Flood">Severe Flood</option>
+      </select>
+    </div>
+
+    <div class="form-field">
+      <label for="flooding">Flooding Level</label>
+      <select id="flooding" name="location" required>
+        <option value="" disabled selected>Select location</option>
+        <option value="None">None</option>
+        <option value="Partial">Partial</option>
+        <option value="Heavy">Heavy</option>
+      
+      </select>
+    </div>
+  </div>
+
+  <button type="submit">Analyze Severity</button>
+</div>
+</body>
+</html>

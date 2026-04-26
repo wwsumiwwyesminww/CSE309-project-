@@ -1,0 +1,78 @@
+<!-------Nusrat Jahan Sumaya, ID:2110096, section 03-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Request Form</title>
+  <link rel="stylesheet" href="request_form.css">
+  <script src="request_form.js"></script>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Service Request</h2>
+    <form id="serviceForm">
+      
+      <!-- Basic Info -->
+      <label for="location">Enter Your Location:</label>
+      <input type="text" id="location" name="location" placeholder="e.g., Kuril, Bissho Road" required>
+      
+      <label for="phone">Enter Your Phone Number:</label>
+      <input type="tel" id="phone" name="phone" placeholder="017XXXXXXXX" required>
+      
+      <label for="service">Select Service :</label>
+      
+      <select id="service" name="service" required>
+        <option value="" disabled selected>Select option</option>
+        <option value="Fire">Fire</option>
+        <option value="Water Leak">Water Leak</option>
+        <option value="Electrical Repair">Electrical Repair</option>
+        <option value="Helping hand/ Maid">Helping hand/ Maid</option>
+        <option value="Appliance Repair">Appliance Repair</option>
+        <option value="Door Lock Fix">Door Lock Fix</option>
+        <option value="Pest Control">Pest ControlS</option>
+        <option value="Others">Others</option>
+      </select>
+
+      <label for="serviceType">Select Service Type :</label>
+      
+      <select id="serviceType" name="serviceType" required>
+        <option value="" disabled selected>Select option</option>
+        <option value="Regular">Regular</option>
+        <option value="Emergency">Emergency</option>
+      </select>
+      
+      <label for="time">Select Preferred Time:</label>
+      
+      <select id="time" name="time" required>
+        <option value="" disabled selected>Select option</option>
+        <option value="30min">Within 30 minutes</option>
+        <option value="1hr">Within 1 hour</option>
+        <option value="today">Later today</option>
+      </select>
+      
+      <!-- Location Context -->
+      <h3>Location Context</h3>
+      <label for="room">Room/Area:</label>
+      <select id="room" name="room" required>
+        <option value="" disabled selected>Select option</option>
+        <option value="Kitchen">Kitchen</option>
+        <option value="Bathroom">Bathroom</option>
+        <option value="Living Room">Living Room</option>
+        <option value="Garage">Garage</option>
+        <option value="Bedroom">Bedroom</option>
+        <option value="Basement">Basement</option>
+        <option value="Others">Others</option>
+      </select>
+      
+      <!-- Description -->
+      <label for="description">Extra Description of Your Situation:</label>
+      <textarea id="description" name="description" rows="4" placeholder="Describe the issue..." ></textarea>
+      
+      <button type="submit">Confirm Request</button>
+    </form>
+  </div>
+  
+</body>
+</html>

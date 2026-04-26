@@ -1,0 +1,90 @@
+<!-------Nusrat Jahan Sumaya, ID:2110096, section 03-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SafeHom AI</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <!-- LEFT -->
+  <div class="left">
+    <h1>SafeHom AI</h1>
+
+    <p class="headline">
+      Welcome to our emergency-based <span>home service</span>.
+    </p>
+
+    <p class="subtext">
+      Fast. Reliable. Always ready when it matters most.
+    </p>
+  </div> <!-- ❗ FIXED missing closing div -->
+
+  <!-- RIGHT -->
+  <div class="right">
+    <div class="card">
+      <h2>Login</h2>
+
+      <form onsubmit="login(event)">
+        
+        <input type="text" placeholder="Email address" required>
+        <input type="password" placeholder="Password" required>
+
+        <!-- ✅ Role Selection -->
+        <label>Select Role:</label>
+        <select id="role" required>
+          <option value="" disabled selected>Select role</option>
+          <option value="customer">Customer</option>
+          <option value="admin">Admin</option>
+        </select>
+
+        <button type="submit" class="primary">Log in</button>
+
+      </form>
+
+      <a href="#">Forgotten password?</a>
+
+      <hr>
+
+      <button class="secondary" onclick="goRegister()">Register</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- ✅ SCRIPT -->
+<script>
+function login(e) {
+    e.preventDefault();
+
+    const role = document.getElementById("role").value;
+
+    if (!role) {
+        alert("Please select a role!");
+        return;
+    }
+
+    // Save role
+    localStorage.setItem("role", role);
+
+    // Redirect
+    if (role === "admin") {
+        window.location.href = "admin.php";
+    } else {
+        window.location.href = "home.html";
+    }
+}
+
+// Register button
+function goRegister() {
+    window.location.href = "register.html"; // or keep login.html if no register page
+}
+</script>
+
+</body>
+</html>

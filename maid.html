@@ -1,0 +1,43 @@
+<!------Shahida Yesmin Sumi , ID: 2110727, Section 03-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maid Service Request Form</title>
+  <link rel="stylesheet" href="maid.css">
+  <script src="maid.js"></script>
+</head>
+<body>
+<div class="form-container">
+  <h3 class="section-title">🧹 Maid Service Indicators</h3>
+
+  <div class="severity-group">
+    <div class="form-field">
+      <label for="urgency">Urgency Level:</label>
+      <select id="urgency" name="urgency" required>
+        <option value="" disabled selected>Select urgency</option>
+        <option value="Low">Low</option>
+        <option value="Moderate">Moderate</option>
+        <option value="High">High</option>
+      </select>
+    </div>
+
+    <div class="form-field">
+      <label for="taskType">Task Type:</label>
+      <select id="taskType" name="taskType" required>
+        <option value="" disabled selected>Select task</option>
+        <option value="Cleaning">Cleaning</option>
+        <option value="Cooking">Cooking</option>
+        <option value="Childcare">Childcare</option>
+        <option value="Elderly Care">Elderly Care</option>
+      </select>
+    </div>
+  </div>
+
+  <button type="submit">Confirm Request</button>
+  
+</div>
+</body>
+</html>

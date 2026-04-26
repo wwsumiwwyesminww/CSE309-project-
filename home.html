@@ -1,0 +1,178 @@
+<!-------Nusrat Jahan Sumaya, ID:2110096, section 03-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sheba Clone Ultra</title>
+<link rel="stylesheet" href="home.css">
+
+<script>
+const role = localStorage.getItem("role");
+
+if (!role) {
+    window.location.href = "login.html";
+}
+</script>
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Safehome-AI</div>
+    <script>
+    function logout() {
+        localStorage.removeItem("role");
+    }
+    </script>
+
+    <div class="nav-right">
+        <a href="home.html"><button class="pay">Home</button></a>
+        <a href="allServices.html">All Services</a>
+        <a href="login.html" onclick="logout()">Logout</a>
+        <a href="login.html">Register</a>
+        <span>🛒</span>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>Your Safe Home Assistant</h1>
+        <p>Book and manage all your household services easily from one place</p>
+
+        <div class="search-box">
+            <button class="location">📍 Uttara</button>
+            <input placeholder="Find your service here e.g. AC, Cleaning, Plumbing ...">
+            <button class="search-btn">🔍</button>
+        </div>
+        <div class="cta-main">
+         <a href="request_form.html">
+         <button class="request-btn">🚀 Request a Service</button>
+         </a>
+</div>
+    </div>
+</div>
+
+<!-- CATEGORY -->
+<div class="category-bar">
+    <div class="category">Electrical Repair</div>
+    <div class="category">Plumbing</div>
+    <div class="category">Cleaning</div>
+    <div class="category">Gas Fix</div>
+    <div class="category">Appliance</div>
+    <div class="category">Lock Fix</div>
+    <div class="category">Pest Control</div>
+    <div class="category">Others</div>
+</div>
+
+<!-- SECTION 1 -->
+<div class="section">
+    <h2>For Your Home</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src = "https://cdn.vectorstock.com/i/500p/96/00/appliance-repair-technician-vector-60319600.jpg" alt="Appliance">
+            <p>Appliance Services</p>
+        </div>
+
+        <div class="card">
+            <img src = "plumber.jpg" alt="Plumbing">
+            <p>Plumbing Services</p>
+        </div>
+
+        <div class="card">
+            <img src = "maid.jpg" alt="Maid">
+            <p>Helping hand / Maid Services</p>
+        </div>
+
+        <div class="card">
+            <img src = "fire.jpg" alt="Fire">
+            <p>Fire / Gas Cylinder Services</p>
+        </div>
+
+        
+
+        <div class="card">
+            <img src = "door.jpg" alt="Lock fix">
+            <p>Door Lock Services</p>
+        </div>
+
+        
+
+        <div class="card">
+            <img src = "https://cdn-icons-png.flaticon.com/512/9970/9970242.png" alt="Others">
+            <p>Other Services</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section">
+    <h2>Recommended</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src = "https://cdn.vectorstock.com/i/500p/96/00/appliance-repair-technician-vector-60319600.jpg" alt="Appliance">
+            <p>Appliance Services</p>
+        </div>
+
+        <div class="card">
+            <img src = "fire.jpg" alt="Fire">
+            <p>Fire / Gas Cylinder Services</p>
+        </div>
+
+        <div class="card">
+            <img src = "pestcontrol.jpg" alt="Fire">
+            <p>Pest Control Services</p>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- FOOTER -->
+<section class="footer-section">
+
+  <div class="cta">
+    <p>Can't find your desired service? Let us know 24/7 in 1212</p>
+    <div class="cta-buttons">
+      <button class="btn-primary">Request a Service</button>
+      <button class="btn-call">📞 1212</button>
+    </div>
+  </div>
+
+  <div class="footer-content">
+
+    <div class="contact">
+      <h4>CONTACT</h4>
+      <p>16516 / 88098780016516</p>
+      <p>info@safehomeAI</p>
+      <p>
+        Corporate Address:<br>
+        M&S Tower, Plot: 2, Road: 11,<br>
+        Block: H, Banani, Dhaka
+      </p>
+    </div>
+
+    <div class="other-pages">
+      <h4>OTHER PAGES</h4>
+      <p>Help</p>
+      <p>Terms of use</p>
+      <p>Privacy Policy</p>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html> 

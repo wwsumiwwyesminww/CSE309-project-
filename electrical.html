@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electrical Repair Request Form</title>
+  <link rel="stylesheet" href="electrical.css">
+  <script src="electrical_request_form.js"></script>
+</head>
+<body>
+<div class="form-container">
+  <h3 class="section-title">⚡ Electrical Severity Indicators</h3>
+
+  <div class="severity-group">
+    <div class="form-field">
+      <label for="powerOutage">Power Outage:</label>
+      <select id="powerOutage" name="powerOutage" required>
+        <option value="" disabled selected>Select option</option>
+        <option value="Partial">Partial</option>
+        <option value="Complete">Complete</option>
+      </select>
+    </div>
+
+    <div class="form-field">
+      <label for="sparks">Visible Sparks:</label>
+      <select id="sparks" name="sparks" required>
+        <option value="" disabled selected>Select option</option>
+        <option value="No">No</option>
+        <option value="Yes">Yes</option>
+      </select>
+    </div>
+
+    <div class="form-field">
+      <label for="smell">Burning Smell:</label>
+      <select id="smell" name="smell" required>
+        <option value="" disabled selected>Select option</option>
+        <option value="No">No</option>
+        <option value="Yes">Yes</option>
+      </select>
+    </div>
+  </div>
+
+  <button type="submit">Analyze Severity</button>
+</div>
+</body>
+</html>

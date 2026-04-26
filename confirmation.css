@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  padding: 20px;
+}
+
+.invoice-container {
+  background: #fff;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.invoice-container h2 {
+  color: #2c7a7b;
+  margin-bottom: 20px;
+}
+
+.invoice-section {
+  margin-bottom: 20px;
+}
+
+.invoice-section h3 {
+  color: #444;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.severity-scale {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.severity-scale span {
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.severity-scale .active {
+  background: #e53e3e;
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #a8bae8;
+  padding: 15px 30px;
+  color: white;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-right {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.pay {
+  background: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}

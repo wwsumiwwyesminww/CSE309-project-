@@ -1,0 +1,63 @@
+<!------Shahida Yesmin Sumi , ID: 2110727, Section 03-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fire Service Request Form</title>
+  <link rel="stylesheet" href="fire.css">
+  <script src="fire.js"></script>
+</head>
+<body>
+    <!-- Severity Indicators -->
+
+<div class="form-container">
+
+  <h3 class="section-title">🔥 Severity Indicators</h3>
+
+  <!-- Fire Indicators -->
+  <div class="severity-group" id="fireIndicators">
+
+    <div class="form-field">
+      <label for="smokeLevel">Smoke Level:</label>
+      <select id="smokeLevel" name="smokeLevel" required>
+        <option value="" disabled selected>Select smoke level</option>
+        <option value="No smoke">No smoke</option>
+        <option value="Low">Low</option>
+        <option value="Moderate">Moderate</option>
+        <option value="High">High</option>
+      </select>
+    </div>
+
+    <div class="form-field">
+      <label for="temperature">Temperature:</label>
+      <select id="temperature" name="temperature" required>
+        <option value="" disabled selected>Select temperature</option>
+        <option value="Normal">Normal</option>
+        <option value="Elevated">Elevated</option>
+        <option value="Critical">Critical</option>
+      </select>
+    </div>
+
+    <div class="form-field">
+      <label for="flames">Visible Flames:</label>
+      <select id="flames" name="flames" required>
+        <option value="" disabled selected>Select option</option>
+        <option value="No">No</option>
+        <option value="Yes">Yes</option>
+      </select>
+    </div>
+
+  </div>
+
+  <!-- Submit Button -->
+  <button type="submit">Analyze Severity</button>
+
+</div>
+    
+</body>
+
+      
+      

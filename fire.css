@@ -1,0 +1,79 @@
+/* General Page Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.form-container {
+  max-width: 800px;
+  width: 100%;
+  
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h2, h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Severity Section */
+.severity-group {
+  margin-top: 15px;
+  padding: 15px;
+  background: #fff5f5; /* light red tone for fire */
+  border-left: 5px solid #e53935; /* fire red */
+  border-radius: 8px;
+}
+
+/* Labels */
+.severity-group label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Select Inputs */
+.severity-group select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Focus Effect */
+.severity-group select:focus {
+  border-color: #e53935;
+  outline: none;
+  box-shadow: 0 0 5px rgba(229, 57, 53, 0.4);
+}
+
+/* Button (if you add one later) */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  background: #e53935;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #c62828;
+}
